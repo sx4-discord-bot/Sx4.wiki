@@ -6,7 +6,6 @@ The following changes apply for all the commands which supported these variables
 
 * Added
     * Assume `time` is a DateTime type. Added `{time.day}`, gives the day of the month of a specified time. Return type is an Integer
-
     * Assume `time` is a DateTime type. Added `{time.month}`, gives the month of the year of a specified time. Return type is an Integer
     * Assume `time` is a DateTime type. Added `{time.year}`, gives the the year of a specified time. Return type is an Integer
     * Assume `list` is a List type. Added `{list.length}`, gives you the length of the list. Return type is an Integer
@@ -30,7 +29,6 @@ The following changes apply for all the commands which supported these variables
 
 * Functions
     * Added `multiply`, allows you to multiply a number like so `{number.multiply(10)}`
-
     * Added `add`, allows you to add to a number like so `{number.add(10)}`
     * Added `subtract`, allows you to subtract from a number like so `{number.subtract(10)}`
     * Added `divide`, allows you to divide a number like so `{number.divide(10)}`
