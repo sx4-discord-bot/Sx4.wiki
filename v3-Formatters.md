@@ -43,5 +43,4 @@ The following changes apply for all the commands which supported these variables
     * Added `sum`, allows you to sum a List of numbers like so `{list.sum()}`. Assume the List is `[1, 2, 3]` this would be converted to an Integer of `6`
     * Added `subList`, allows you to manipulate a List size like so `{list.subList(0, -1)}`. Assume the List is `[cat, dog, fish]` this would be converted to `[cat, dog]`
     * Added `int`, allows you to get a random number on a Random type like so `{random.int(100)}`
-    * Added 
     
