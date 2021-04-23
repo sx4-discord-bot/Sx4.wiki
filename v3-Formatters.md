@@ -28,6 +28,12 @@ The following changes apply for all the commands which supported these variables
     * Assume `badge` is a Badge type. Added `{badge.offset}`, gives the id/offset of a badge. Return type is an Integer
 
 * Functions
+    * Added `equals`, allows you to compare two objects to see if they are equal like so `{number.equals(1)}`
+    * Added `notEquals`, allows you to compare two objects to see if they are not equal like so `{number.notEquals(1)}`
+    * Added `gt`, allows you to compare two numbers to see if the first number is greater than the other like so `{number.gt(1)}`
+    * Added `gte`, allows you to compare two numbers to see if the first number is greater than or equal the other like so `{number.gte(1)}`
+    * Added `lt`, allows you to compare two numbers to see if the first number is less than the other like so `{number.lt(1)}`
+    * Added `lte`, allows you to compare two numbers to see if the first number is less than or equal the other like so `{number.lte(1)}`
     * Added `multiply`, allows you to multiply a number like so `{number.multiply(10)}`
     * Added `add`, allows you to add to a number like so `{number.add(10)}`
     * Added `subtract`, allows you to subtract from a number like so `{number.subtract(10)}`
