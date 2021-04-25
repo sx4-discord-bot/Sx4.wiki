@@ -38,9 +38,11 @@ The following changes apply for all the commands which supported these variables
     * Added `add`, allows you to add to a number like so `{number.add(10)}`
     * Added `subtract`, allows you to subtract from a number like so `{number.subtract(10)}`
     * Added `divide`, allows you to divide a number like so `{number.divide(10)}`
+    * Added `format`, allows you to format a Integer to a String like so `{number.format(,##0.##)}` following [DecimalFormat](https://docs.oracle.com/javase/7/docs/api/java/text/DecimalFormat.html#:~:text=Symbol)
     * Added `plusDays`, allows you to add days to a DateTime like so `{time.plusDays(10)}`
     * Added `plusHours`, allows you to add hours to a DateTime like so `{time.plusHours(10)}`
     * Added `plusSeconds`, allows you to add seconds to a DateTime like so `{time.plusSeconds(10)}`
+    * Added `difference`, allows you to find the difference in seconds between 2 DateTime types like so `{time.difference({time.plusDays(1)})}`
     * Added `format`, allows you to format a DateTime to a String like so `{time.format(dd/MM/uuuu)}` following [DateTimeFormatter](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#:~:text=Symbol)
     * Added `substring`, allows you to manipulate a Strings size like so `{string.substring(0, 3)}`. Assume the string is `Shea` this would then be converted to `She`
     * Added `map`, allows you to map a List like so `{list.map({this.substring(0, -1)})}`. Assume the List is `[cat, dog, fish]` this would then be converted to `[ca, do, fis]`
@@ -49,4 +51,7 @@ The following changes apply for all the commands which supported these variables
     * Added `sum`, allows you to sum a List of numbers like so `{list.sum()}`. Assume the List is `[1, 2, 3]` this would be converted to an Integer of `6`
     * Added `subList`, allows you to manipulate a List size like so `{list.subList(0, -1)}`. Assume the List is `[cat, dog, fish]` this would be converted to `[cat, dog]`
     * Added `int`, allows you to get a random number on a Random type like so `{random.int(100)}`
+
+* Static Functions
+   * Added `number`, allows you to reference a Number without having a variable like so `{number(100)}`
     
