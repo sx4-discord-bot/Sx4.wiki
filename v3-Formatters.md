@@ -55,5 +55,5 @@ The following changes apply for all the commands which supported these variables
 * Static Functions
    * Added `number`, allows you to reference a Number without having a variable like so `{number(100)}`
    * Added `string`, allows you to reference a String wtihout having a variable like so `{string(hello)}`
-   * Added `set`, allows you to set a variable to shorten your formatters like so `{set(ten, {number.multiply(10)}).divide(5)} {ten}` this would return `10 50` assuming `number` is 5
+   * Added `set`, allows you to set a variable to shorten your formatters like so `{set(ten,{number.multiply(10)}).divide(5)} {ten}` this would return `10 50` assuming `number` is 5
     
