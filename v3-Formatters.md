@@ -46,7 +46,7 @@ The following changes apply for all the commands which supported these variables
     * Added `format`, allows you to format a DateTime to a String like so `{time.format(dd/MM/uuuu)}` following [DateTimeFormatter](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#:~:text=Symbol)
     * Added `substring`, allows you to manipulate a Strings size like so `{string.substring(0,3)}`. Assume the string is `Shea` this would then be converted to `She`
     * Added `map`, allows you to map a List like so `{list.map({this.substring(0,-1)})}`. Assume the List is `[cat, dog, fish]` this would then be converted to `[ca, do, fis]`
-    * Added `filter`, allows you to filter a List based on a condition like so `{list.filter({this}!=cat)}`. Assume the List is `[cat, dog, fish]` this would then be converted to `[dog, fish]`
+    * Added `filter`, allows you to filter a List based on a condition like so `{list.filter({this.notEquals(cat)})}`. Assume the List is `[cat, dog, fish]` this would then be converted to `[dog, fish]`
     * Added `get`, allows you to get an element in a List at a specific index like so `{list.get(0)}`
     * Added `sum`, allows you to sum a List of numbers like so `{list.sum()}`. Assume the List is `[1, 2, 3]` this would be converted to an Integer of `6`
     * Added `subList`, allows you to manipulate a List size like so `{list.subList(0,-1)}`. Assume the List is `[cat, dog, fish]` this would be converted to `[cat, dog]`
